@@ -1,0 +1,60 @@
+{
+  "title": "Ukrainian Law Resources",
+  "language": "uk",
+  "jurisdiction": "UA",
+  "updated": "2026-12-18",
+  "maintainer": {
+    "name_uk": "Микита Лисенко",
+    "name_en": "Mykyta Lysenko",
+    "role": "Ukrainian attorney-at-law",
+    "website": "https://lysenko-law.pages.dev/"
+  },
+  "sources": [
+    {
+      "id": "rada-legislation",
+      "category": "legislation",
+      "name_uk": "Законодавство України — Верховна Рада України",
+      "name_en": "Legislation of Ukraine — Verkhovna Rada of Ukraine",
+      "url": "https://zakon.rada.gov.ua/",
+      "description_uk": "Пошук нормативних актів, перегляд редакцій та статусу чинності.",
+      "description_en": "Search legislation, versions and status."
+    },
+    {
+      "id": "judicial-decisions",
+      "category": "case-law",
+      "name_uk": "Єдиний державний реєстр судових рішень",
+      "name_en": "Unified State Register of Court Decisions",
+      "url": "https://reyestr.court.gov.ua/Search",
+      "description_uk": "Пошук доступних судових рішень.",
+      "description_en": "Search available judicial decisions."
+    },
+    {
+      "id": "attorneys-register",
+      "category": "professional-register",
+      "name_uk": "Єдиний реєстр адвокатів України",
+      "name_en": "Unified Register of Attorneys of Ukraine",
+      "url": "https://erau.unba.org.ua/",
+      "description_uk": "Перевірка відомостей про адвокатів України.",
+      "description_en": "Find information about attorneys in Ukraine."
+    },
+    {
+      "id": "legal-aid",
+      "category": "legal-aid",
+      "name_uk": "Безоплатна правнича допомога",
+      "name_en": "Free Legal Aid",
+      "url": "https://legalaid.gov.ua/",
+      "description_uk": "Інформація про правничу допомогу та способи звернення.",
+      "description_en": "Information about legal aid services and contact methods."
+    },
+    {
+      "id": "mfa-spain",
+      "category": "consular-information",
+      "name_uk": "МЗС України — Посольство України в Іспанії",
+      "name_en": "Ministry of Foreign Affairs of Ukraine — Embassy in Spain",
+      "url": "https://mfa.gov.ua/embassies/ispaniya",
+      "description_uk": "Дипломатичні контакти та офіційна консульська інформація.",
+      "description_en": "Official diplomatic contacts and consular information."
+    }
+  ],
+  "notice": "Source discovery only; verify current information at the original source. No individualized legal advice."
+}
