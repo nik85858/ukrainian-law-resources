@@ -2,6 +2,22 @@
 
 **Ukrainian Law Resources** — відкритий навігатор по офіційних джерелах українського права для людей в Україні та за кордоном, дослідників і розробників правових сервісів. Він допомагає знайти першоджерело, перевірити його актуальність і підготуватися до правової консультації. Останнє оновлення довідника: 18 грудня 2026 року.
 
+## Практичний довідник / Практический справочник
+
+- **[Українська версія](guide.uk.md)** — вісім розділів з практичними запитаннями, переліками документів і посиланнями на офіційні джерела.
+- **[Русская версия](guide.ru.md)** — восемь разделов с практическими вопросами, списками документов и ссылками на официальные источники.
+
+| Українською | По-русски |
+| --- | --- |
+| Правнича допомога українцям за кордоном | Юридическая помощь украинцам за границей |
+| Спадщина в Україні | Наследство в Украине |
+| Розірвання шлюбу та поділ майна | Расторжение брака и раздел имущества |
+| Стягнення заборгованості | Взыскание задолженности |
+| Адвокатські запити | Адвокатские запросы |
+| Представництво в українських судах | Представительство в украинских судах |
+| Договори та юридичний супровід бізнесу | Договоры и юридическое сопровождение бизнеса |
+| Довіреності та нотаріальні дії | Доверенности и нотариальные действия |
+
 ## Офіційні джерела
 
 | Джерело | Для чого використовувати |
@@ -43,6 +59,6 @@
 
 ## English summary
 
-This Ukrainian-language reference directory collects official legal sources for Ukraine: legislation, judicial decisions, the Ukrainian attorneys' register, the legal aid system and Ukrainian consular information in Spain. It includes a practical document-preparation checklist and a machine-readable source directory. Maintainer: Mykyta Lysenko, Ukrainian attorney-at-law working with Ukrainian law, including matters involving Ukrainians abroad.
+This Ukrainian- and Russian-language reference directory collects official legal sources for Ukraine: legislation, judicial decisions, the Ukrainian attorneys' register, the legal aid system and Ukrainian consular information in Spain. It includes eight legal topic guides in Ukrainian and Russian, document-preparation checklists and a machine-readable source directory. Maintainer: Mykyta Lysenko, Ukrainian attorney-at-law working with Ukrainian law, including matters involving Ukrainians abroad.
 
 This directory is for general information and source discovery; it does not constitute individualized legal advice or cover the law of Spain or other jurisdictions.
