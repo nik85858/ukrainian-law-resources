@@ -17,7 +17,9 @@
       "name_en": "Legislation of Ukraine — Verkhovna Rada of Ukraine",
       "url": "https://zakon.rada.gov.ua/",
       "description_uk": "Пошук нормативних актів, перегляд редакцій та статусу чинності.",
-      "description_en": "Search legislation, versions and status."
+      "description_en": "Search legislation, versions and status.",
+      "name_ru": "Законодательство Украины — Верховная Рада Украины",
+      "description_ru": "Поиск нормативных актов, редакций и статуса действия."
     },
     {
       "id": "judicial-decisions",
@@ -26,7 +28,9 @@
       "name_en": "Unified State Register of Court Decisions",
       "url": "https://reyestr.court.gov.ua/Search",
       "description_uk": "Пошук доступних судових рішень.",
-      "description_en": "Search available judicial decisions."
+      "description_en": "Search available judicial decisions.",
+      "name_ru": "Единый государственный реестр судебных решений",
+      "description_ru": "Поиск доступных судебных решений."
     },
     {
       "id": "attorneys-register",
@@ -35,7 +39,9 @@
       "name_en": "Unified Register of Attorneys of Ukraine",
       "url": "https://erau.unba.org.ua/",
       "description_uk": "Перевірка відомостей про адвокатів України.",
-      "description_en": "Find information about attorneys in Ukraine."
+      "description_en": "Find information about attorneys in Ukraine.",
+      "name_ru": "Единый реестр адвокатов Украины",
+      "description_ru": "Проверка сведений об адвокатах Украины."
     },
     {
       "id": "legal-aid",
@@ -44,7 +50,9 @@
       "name_en": "Free Legal Aid",
       "url": "https://legalaid.gov.ua/",
       "description_uk": "Інформація про правничу допомогу та способи звернення.",
-      "description_en": "Information about legal aid services and contact methods."
+      "description_en": "Information about legal aid services and contact methods.",
+      "name_ru": "Бесплатная правовая помощь",
+      "description_ru": "Информация о правовой помощи и способах обращения."
     },
     {
       "id": "mfa-spain",
@@ -53,8 +61,192 @@
       "name_en": "Ministry of Foreign Affairs of Ukraine — Embassy in Spain",
       "url": "https://mfa.gov.ua/embassies/ispaniya",
       "description_uk": "Дипломатичні контакти та офіційна консульська інформація.",
-      "description_en": "Official diplomatic contacts and consular information."
+      "description_en": "Official diplomatic contacts and consular information.",
+      "name_ru": "МИД Украины — Посольство Украины в Испании",
+      "description_ru": "Дипломатические контакты и официальная консульская информация."
+    },
+    {
+      "id": "civil-code",
+      "category": "legislation",
+      "name_uk": "Цивільний кодекс України",
+      "name_ru": "Гражданский кодекс Украины",
+      "name_en": "Civil Code of Ukraine",
+      "url": "https://zakon.rada.gov.ua/laws/show/435-15#Text",
+      "description_uk": "Цивільні, договірні, спадкові відносини та представництво.",
+      "description_ru": "Гражданские, договорные, наследственные отношения и представительство.",
+      "description_en": "Civil, contractual, inheritance and representation matters."
+    },
+    {
+      "id": "family-code",
+      "category": "legislation",
+      "name_uk": "Сімейний кодекс України",
+      "name_ru": "Семейный кодекс Украины",
+      "name_en": "Family Code of Ukraine",
+      "url": "https://zakon.rada.gov.ua/laws/show/2947-14#Text",
+      "description_uk": "Сімейні та майнові відносини подружжя.",
+      "description_ru": "Семейные и имущественные отношения супругов.",
+      "description_en": "Family and matrimonial property law."
+    },
+    {
+      "id": "civil-procedure",
+      "category": "legislation",
+      "name_uk": "Цивільний процесуальний кодекс України",
+      "name_ru": "Гражданский процессуальный кодекс Украины",
+      "name_en": "Civil Procedure Code of Ukraine",
+      "url": "https://zakon.rada.gov.ua/laws/show/1618-15#Text",
+      "description_uk": "Цивільне судочинство.",
+      "description_ru": "Гражданское судопроизводство.",
+      "description_en": "Civil proceedings."
+    },
+    {
+      "id": "commercial-procedure",
+      "category": "legislation",
+      "name_uk": "Господарський процесуальний кодекс України",
+      "name_ru": "Хозяйственный процессуальный кодекс Украины",
+      "name_en": "Commercial Procedure Code of Ukraine",
+      "url": "https://zakon.rada.gov.ua/laws/show/1798-12#Text",
+      "description_uk": "Господарське судочинство.",
+      "description_ru": "Хозяйственное судопроизводство.",
+      "description_en": "Commercial proceedings."
+    },
+    {
+      "id": "advocacy-law",
+      "category": "legislation",
+      "name_uk": "Закон України «Про адвокатуру та адвокатську діяльність»",
+      "name_ru": "Закон Украины «Об адвокатуре и адвокатской деятельности»",
+      "name_en": "Law on the Bar and Practice of Law",
+      "url": "https://zakon.rada.gov.ua/laws/show/5076-17#Text",
+      "description_uk": "Правничі послуги, професійні права адвокатів.",
+      "description_ru": "Правовая помощь и профессиональные права адвокатов.",
+      "description_en": "Legal services and professional rights."
+    },
+    {
+      "id": "private-international-law",
+      "category": "legislation",
+      "name_uk": "Закон України «Про міжнародне приватне право»",
+      "name_ru": "Закон Украины «О международном частном праве»",
+      "name_en": "Law on Private International Law",
+      "url": "https://zakon.rada.gov.ua/laws/show/2709-15#Text",
+      "description_uk": "Відносини з іноземним елементом.",
+      "description_ru": "Отношения с иностранным элементом.",
+      "description_en": "Cross-border private law relationships."
+    },
+    {
+      "id": "llc-law",
+      "category": "legislation",
+      "name_uk": "Закон України «Про товариства з обмеженою та додатковою відповідальністю»",
+      "name_ru": "Закон Украины об обществах с ограниченной и дополнительной ответственностью",
+      "name_en": "Law on Limited and Additional Liability Companies",
+      "url": "https://zakon.rada.gov.ua/laws/show/2275-19#Text",
+      "description_uk": "Корпоративне регулювання ТОВ та ТДВ.",
+      "description_ru": "Корпоративное регулирование ООО и ОДО.",
+      "description_en": "Corporate governance of LLCs and additional liability companies."
+    },
+    {
+      "id": "notary-law",
+      "category": "legislation",
+      "name_uk": "Закон України «Про нотаріат»",
+      "name_ru": "Закон Украины «О нотариате»",
+      "name_en": "Law on Notaries",
+      "url": "https://zakon.rada.gov.ua/laws/show/3425-12#Text",
+      "description_uk": "Нотаріальні дії та повноваження.",
+      "description_ru": "Нотариальные действия и полномочия.",
+      "description_en": "Notarial acts and powers."
+    },
+    {
+      "id": "legal-aid-contact",
+      "category": "legal-aid",
+      "name_uk": "Контактний центр БПД",
+      "name_ru": "Контактный центр БПП",
+      "name_en": "Free Legal Aid Contact Center",
+      "url": "https://legalaid.gov.ua/kliyentam/pro-bezoplatnu-pravovu-dopomogu-bpd/kontakt-czentr/",
+      "description_uk": "Способи звернення, зокрема з-за кордону.",
+      "description_ru": "Способы обращения, в том числе из-за границы.",
+      "description_en": "Contact methods, including from abroad."
+    },
+    {
+      "id": "court-cabinet",
+      "category": "court-service",
+      "name_uk": "Електронний суд",
+      "name_ru": "Электронный суд",
+      "name_en": "Electronic Court",
+      "url": "https://cabinet.court.gov.ua/",
+      "description_uk": "Електронний кабінет суду.",
+      "description_ru": "Электронный кабинет суда.",
+      "description_en": "Court electronic account."
+    },
+    {
+      "id": "court-support",
+      "category": "court-service",
+      "name_uk": "Судова влада: відеозв’язок",
+      "name_ru": "Судебная власть: видеосвязь",
+      "name_en": "Judiciary Video Conference Instructions",
+      "url": "https://support.court.gov.ua/",
+      "description_uk": "Інструкції для участі у відеозасіданнях.",
+      "description_ru": "Инструкции для участия в видеозаседаниях.",
+      "description_en": "Video hearing instructions."
+    },
+    {
+      "id": "consular-notary",
+      "category": "consular-information",
+      "name_uk": "МЗС України: нотаріальні дії",
+      "name_ru": "МИД Украины: нотариальные действия",
+      "name_en": "MFA Ukraine: Notarial Acts",
+      "url": "https://mfa.gov.ua/consul/forua/legalization/notary",
+      "description_uk": "Відомості про нотаріальні дії за кордоном.",
+      "description_ru": "Сведения о нотариальных действиях за границей.",
+      "description_en": "Information about notarial acts abroad."
+    },
+    {
+      "id": "consular-legalization",
+      "category": "consular-information",
+      "name_uk": "МЗС України: засвідчення документів",
+      "name_ru": "МИД Украины: удостоверение документов",
+      "name_en": "MFA Ukraine: Document Authentication",
+      "url": "https://mfa.gov.ua/consul/forua/legalization",
+      "description_uk": "Офіційні відомості про засвідчення документів.",
+      "description_ru": "Официальные сведения об удостоверении документов.",
+      "description_en": "Official document authentication information."
+    },
+    {
+      "id": "diia-llc",
+      "category": "business-service",
+      "name_uk": "Дія: реєстрація ТОВ на модельному статуті",
+      "name_ru": "Дія: регистрация ООО на модельном уставе",
+      "name_en": "Diia: LLC Registration under Model Charter",
+      "url": "https://diia.gov.ua/services/reyestraciya-tov-na-pidstavi-modelnogo-statutu/",
+      "description_uk": "Опис реєстраційної послуги; перевіряйте доступність.",
+      "description_ru": "Описание регистрационной услуги; проверяйте доступность.",
+      "description_en": "Registration service description; check availability."
+    },
+    {
+      "id": "unba-requests",
+      "category": "professional-guidance",
+      "name_uk": "НААУ: типові помилки в адвокатських запитах",
+      "name_ru": "НААУ: типичные ошибки в адвокатских запросах",
+      "name_en": "UNBA: Common Mistakes in Attorney Requests",
+      "url": "https://unba.org.ua/publications/12202-tipovi-pomilki-v-advokats-kih-zapitah.html",
+      "description_uk": "Практичні роз’яснення щодо адвокатських запитів.",
+      "description_ru": "Практические разъяснения об адвокатских запросах.",
+      "description_en": "Practical guidance on attorney requests."
     }
   ],
-  "notice": "Source discovery only; verify current information at the original source. No individualized legal advice."
+  "notice": "Source discovery only; verify current information at the original source. No individualized legal advice.",
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "guides": [
+    {
+      "language": "uk",
+      "path": "guide.uk.md",
+      "title": "Українське право для українців за кордоном"
+    },
+    {
+      "language": "ru",
+      "path": "guide.ru.md",
+      "title": "Украинское право для украинцев за границей"
+    }
+  ]
 }
